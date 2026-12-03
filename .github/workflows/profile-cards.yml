@@ -1,0 +1,27 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    # Daily at 03:17 UTC (11:17 UTC+8). For weekly: "17 3 * * 1"
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          THEME: github_dark
+          UTC_OFFSET: "8"
+          EXCLUDE: "HTML,CSS"
+          AUTO_PUSH: true

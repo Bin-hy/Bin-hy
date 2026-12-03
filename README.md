@@ -26,12 +26,12 @@
 ## GitHub Stats
 
 <p align="center">
-  <img width="420" src="https://github-readme-stats.vercel.app/api?username=Bin-hy&show_icons=true&hide_rank=true&hide_border=true&locale=cn&custom_title=Binhy&card_width=420&bg_color=0f172a&title_color=0ea5e9&text_color=e2e8f0&icon_color=38bdf8" alt="GitHub Stats" />
-  <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bin-hy&layout=compact&langs_count=8&hide=html,css&hide_border=true&locale=cn&card_width=420&bg_color=0f172a&title_color=0ea5e9&text_color=e2e8f0" alt="Top Languages" />
+  <img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bin-hy&bg_color=0f172a&color=94a3b8&line=0ea5e9&point=e2e8f0&area=true&area_color=0ea5e9&hide_border=true&custom_title=Contribution%20Activity&title_color=0ea5e9" alt="Contribution Activity" />
+  <img width="420" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+  <img width="420" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" />
 </p>
 
 <div align="center">
